@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "core.framework",
+    "module": "core-ng-test",
+    "version": "9.6.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api",
+          "version": {
+            "requires": "6.1.3"
+          }
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-params",
+          "version": {
+            "requires": "6.1.3"
+          }
+        },
+        {
+          "group": "org.mockito",
+          "module": "mockito-junit-jupiter",
+          "version": {
+            "requires": "5.24.0"
+          }
+        },
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.27.7"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ng-test-9.6.3.jar",
+          "url": "core-ng-test-9.6.3.jar",
+          "size": 51142,
+          "sha512": "b5a1290068eac3f98e484854cb18efdcac4badd9552098807a7e1c7f019d42b6ee5716bfd83338aa76d21e35bc8247b4c8369da42b957979fc7575e531cc177c",
+          "sha256": "cab5e91f20cc0ba6ba88e239609d8dc34000fdd3def71d2747ac015d52561c26",
+          "sha1": "95e20c0317e7e6d826b19e5777fd9f2aec301a98",
+          "md5": "73db39ed7a1a4dcd5d39f4c5fde3b470"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "core.framework",
+          "module": "core-ng",
+          "version": {
+            "requires": "9.6.3"
+          }
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-engine",
+          "version": {
+            "requires": "6.1.3"
+          }
+        },
+        {
+          "group": "org.junit.platform",
+          "module": "junit-platform-launcher"
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-api",
+          "version": {
+            "requires": "6.1.3"
+          }
+        },
+        {
+          "group": "org.junit.jupiter",
+          "module": "junit-jupiter-params",
+          "version": {
+            "requires": "6.1.3"
+          }
+        },
+        {
+          "group": "org.mockito",
+          "module": "mockito-junit-jupiter",
+          "version": {
+            "requires": "5.24.0"
+          }
+        },
+        {
+          "group": "org.assertj",
+          "module": "assertj-core",
+          "version": {
+            "requires": "3.27.7"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ng-test-9.6.3.jar",
+          "url": "core-ng-test-9.6.3.jar",
+          "size": 51142,
+          "sha512": "b5a1290068eac3f98e484854cb18efdcac4badd9552098807a7e1c7f019d42b6ee5716bfd83338aa76d21e35bc8247b4c8369da42b957979fc7575e531cc177c",
+          "sha256": "cab5e91f20cc0ba6ba88e239609d8dc34000fdd3def71d2747ac015d52561c26",
+          "sha1": "95e20c0317e7e6d826b19e5777fd9f2aec301a98",
+          "md5": "73db39ed7a1a4dcd5d39f4c5fde3b470"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "core-ng-test-9.6.3-sources.jar",
+          "url": "core-ng-test-9.6.3-sources.jar",
+          "size": 25109,
+          "sha512": "e1352262d223cc946a690c05cf8639b2470bd6edf145c4e5427f38288ad670430dee580c8f3a31e13e93c5a094541a623f588dbff30691e10be219825eda3102",
+          "sha256": "f4808d2e7f5fb518dfbc51bbec968074f258217579c72cc3ec1a628837724882",
+          "sha1": "69a823dfc40a36e02e0768ca49b5196614561921",
+          "md5": "abb6d15a29f010192fdbe869f17ca3fb"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "core.framework",
+    "module": "core-ng-search-test",
+    "version": "9.6.3",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "core-ng-search-test-9.6.3.jar",
+          "url": "core-ng-search-test-9.6.3.jar",
+          "size": 11126,
+          "sha512": "6b019405ad5e416879bc5731f4e630876528aed70b845b28acf8ebdf29a7464df33c622d69eb0a543bc82eac65b3d10a619b5711fc7b8b0f35318a50c2ced189",
+          "sha256": "c727d2159bf74e56a64ba55e565f57c63e4c86cb78c4e369f32ac12814b2d189",
+          "sha1": "e91a45f307d2f088e1155e46051812cc35daa4be",
+          "md5": "430fd680fc9c5730426bcd5a9855f646"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "core.framework",
+          "module": "core-ng-test",
+          "version": {
+            "requires": "9.6.3"
+          }
+        },
+        {
+          "group": "core.framework",
+          "module": "core-ng-search",
+          "version": {
+            "requires": "9.6.3"
+          }
+        },
+        {
+          "group": "org.elasticsearch",
+          "module": "elasticsearch",
+          "version": {
+            "requires": "9.4.3"
+          },
+          "excludes": [
+            {
+              "group": "io.opentelemetry",
+              "module": "*"
+            }
+          ]
+        },
+        {
+          "group": "org.elasticsearch.plugin",
+          "module": "transport-netty4",
+          "version": {
+            "requires": "9.4.3"
+          }
+        },
+        {
+          "group": "core.framework.elasticsearch.module",
+          "module": "mapper-extras",
+          "version": {
+            "requires": "9.4.3"
+          }
+        },
+        {
+          "group": "core.framework.elasticsearch.module",
+          "module": "lang-painless",
+          "version": {
+            "requires": "9.4.3"
+          }
+        },
+        {
+          "group": "core.framework.elasticsearch.module",
+          "module": "analysis-common",
+          "version": {
+            "requires": "9.4.3"
+          }
+        },
+        {
+          "group": "core.framework.elasticsearch.module",
+          "module": "reindex",
+          "version": {
+            "requires": "9.4.3"
+          }
+        },
+        {
+          "group": "org.apache.logging.log4j",
+          "module": "log4j-to-slf4j",
+          "version": {
+            "requires": "2.19.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ng-search-test-9.6.3.jar",
+          "url": "core-ng-search-test-9.6.3.jar",
+          "size": 11126,
+          "sha512": "6b019405ad5e416879bc5731f4e630876528aed70b845b28acf8ebdf29a7464df33c622d69eb0a543bc82eac65b3d10a619b5711fc7b8b0f35318a50c2ced189",
+          "sha256": "c727d2159bf74e56a64ba55e565f57c63e4c86cb78c4e369f32ac12814b2d189",
+          "sha1": "e91a45f307d2f088e1155e46051812cc35daa4be",
+          "md5": "430fd680fc9c5730426bcd5a9855f646"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "core-ng-search-test-9.6.3-sources.jar",
+          "url": "core-ng-search-test-9.6.3-sources.jar",
+          "size": 7125,
+          "sha512": "9d87c0a329f538c80f2d9d4233d5674cacaded920f570f27565461c69563da91be0cf1e5baccbcef8655611094ee7f9c5ccd8a3a1ecaf55801fafcf5d5d4d48e",
+          "sha256": "c65750f66078c859c550d47b5b6fa1691e655e05b8c8e87f30995163b7b43017",
+          "sha1": "1b036b1dba814cb1e930af9bb17dea8a9c94b431",
+          "md5": "1e6a028a6cc91e10eb726e4b39a85567"
+        }
+      ]
+    }
+  ]
+}
