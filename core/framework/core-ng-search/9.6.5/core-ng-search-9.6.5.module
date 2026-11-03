@@ -1,0 +1,154 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "core.framework",
+    "module": "core-ng-search",
+    "version": "9.6.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "core.framework",
+          "module": "core-ng",
+          "version": {
+            "requires": "9.6.5"
+          }
+        },
+        {
+          "group": "co.elastic.clients",
+          "module": "elasticsearch-java",
+          "version": {
+            "requires": "9.4.3"
+          },
+          "excludes": [
+            {
+              "group": "io.opentelemetry",
+              "module": "*"
+            },
+            {
+              "group": "io.opentelemetry.semconv",
+              "module": "*"
+            },
+            {
+              "group": "com.fasterxml.jackson.core",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ng-search-9.6.5.jar",
+          "url": "core-ng-search-9.6.5.jar",
+          "size": 59736,
+          "sha512": "90129fd14875226138e642827c594354736928eebedab27888555ffaac03428865888b3a67551b86e2be7cd54883762d6221ab1a99ebf2a168c8cce182da1053",
+          "sha256": "3c60c7f2781508e8c803c020914aae12e44196f723b3b309db01dd2aa5bc8c4d",
+          "sha1": "3fcbf7cd725f2a8ca080266d514188cfe396e106",
+          "md5": "942e4555ec2920b6ca6d7c3a9e971094"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "co.elastic.clients",
+          "module": "elasticsearch-rest5-client",
+          "version": {
+            "requires": "9.4.3"
+          }
+        },
+        {
+          "group": "tools.jackson.core",
+          "module": "jackson-databind",
+          "version": {
+            "requires": "3.2.4"
+          }
+        },
+        {
+          "group": "core.framework",
+          "module": "core-ng",
+          "version": {
+            "requires": "9.6.5"
+          }
+        },
+        {
+          "group": "co.elastic.clients",
+          "module": "elasticsearch-java",
+          "version": {
+            "requires": "9.4.3"
+          },
+          "excludes": [
+            {
+              "group": "io.opentelemetry",
+              "module": "*"
+            },
+            {
+              "group": "io.opentelemetry.semconv",
+              "module": "*"
+            },
+            {
+              "group": "com.fasterxml.jackson.core",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ng-search-9.6.5.jar",
+          "url": "core-ng-search-9.6.5.jar",
+          "size": 59736,
+          "sha512": "90129fd14875226138e642827c594354736928eebedab27888555ffaac03428865888b3a67551b86e2be7cd54883762d6221ab1a99ebf2a168c8cce182da1053",
+          "sha256": "3c60c7f2781508e8c803c020914aae12e44196f723b3b309db01dd2aa5bc8c4d",
+          "sha1": "3fcbf7cd725f2a8ca080266d514188cfe396e106",
+          "md5": "942e4555ec2920b6ca6d7c3a9e971094"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "core-ng-search-9.6.5-sources.jar",
+          "url": "core-ng-search-9.6.5-sources.jar",
+          "size": 24982,
+          "sha512": "40d5563a679720501a4876ae1d63a03e9fc53e8046188df4c5cfe369ad19d55733961c5439285471852ff66489a19adf81ebc4c407281ef6759efb16aea755bf",
+          "sha256": "8215dd6698edf11c1fc55e4c7b45d11be32d5f0403c95c29b6906c0270ed71a3",
+          "sha1": "9ab6aafcdb780f51e8b43592b5b753f416d93579",
+          "md5": "fa4715b19a2b6dba7e6f869f1b5ba02e"
+        }
+      ]
+    }
+  ]
+}

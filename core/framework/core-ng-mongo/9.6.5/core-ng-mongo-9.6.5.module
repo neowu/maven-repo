@@ -1,0 +1,112 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "core.framework",
+    "module": "core-ng-mongo",
+    "version": "9.6.5",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "core.framework",
+          "module": "core-ng",
+          "version": {
+            "requires": "9.6.5"
+          }
+        },
+        {
+          "group": "org.mongodb",
+          "module": "mongodb-driver-sync",
+          "version": {
+            "requires": "5.5.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ng-mongo-9.6.5.jar",
+          "url": "core-ng-mongo-9.6.5.jar",
+          "size": 60079,
+          "sha512": "2c190471550434550976eba7b697a663a05b0a0ad87edda64729f6083fd302fe640af93805e8945e92ac8d7819c6fd3989d8cedc1f03083ae12d1a8953ee6fe3",
+          "sha256": "714c30b08a692ec75643fabb9a8c805ec2607ca39620aac3b3d5084cf23c51bc",
+          "sha1": "26849f0f0bc4be185b6693a5642739f6d9040399",
+          "md5": "25503c6f0a869de59bce58bc4c889688"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "core.framework",
+          "module": "core-ng",
+          "version": {
+            "requires": "9.6.5"
+          }
+        },
+        {
+          "group": "org.mongodb",
+          "module": "mongodb-driver-sync",
+          "version": {
+            "requires": "5.5.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ng-mongo-9.6.5.jar",
+          "url": "core-ng-mongo-9.6.5.jar",
+          "size": 60079,
+          "sha512": "2c190471550434550976eba7b697a663a05b0a0ad87edda64729f6083fd302fe640af93805e8945e92ac8d7819c6fd3989d8cedc1f03083ae12d1a8953ee6fe3",
+          "sha256": "714c30b08a692ec75643fabb9a8c805ec2607ca39620aac3b3d5084cf23c51bc",
+          "sha1": "26849f0f0bc4be185b6693a5642739f6d9040399",
+          "md5": "25503c6f0a869de59bce58bc4c889688"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "core-ng-mongo-9.6.5-sources.jar",
+          "url": "core-ng-mongo-9.6.5-sources.jar",
+          "size": 28818,
+          "sha512": "b01cd7413e4e2e4180a18db8caa9ede938bb3d94f8dc0cb4103bee0a59db78118a2bda8d95b046491c9c63cf7f0b41d5774e464ac124cfead7dcb6a0095bddc5",
+          "sha256": "ee633217c84ca23e0e31af7a1e9f7234b0724db27a823452c1813c199d91dfce",
+          "sha1": "f72566907b2169a95e59fe7bf28e5db1fd71a38f",
+          "md5": "23a51bdc3b06a86bd66ddcb20882bfe6"
+        }
+      ]
+    }
+  ]
+}
