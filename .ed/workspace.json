@@ -1,0 +1,25 @@
+{
+  "center_group": {
+    "type": "pane",
+    "active": false,
+    "items": [],
+    "pinned_count": 0
+  },
+  "docks": {
+    "left": {
+      "visible": true,
+      "active_panel": "GitPanel",
+      "zoom": false
+    },
+    "right": {
+      "visible": false,
+      "active_panel": null,
+      "zoom": false
+    },
+    "bottom": {
+      "visible": false,
+      "active_panel": null,
+      "zoom": false
+    }
+  }
+}

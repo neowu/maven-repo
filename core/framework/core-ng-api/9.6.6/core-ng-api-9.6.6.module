@@ -1,0 +1,98 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "core.framework",
+    "module": "core-ng-api",
+    "version": "9.6.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ng-api-9.6.6.jar",
+          "url": "core-ng-api-9.6.6.jar",
+          "size": 11023,
+          "sha512": "914effaa0d4b309ced5e9d859cd91188598f2628bcafc322d221c21342036c7a1a110c7d9098f7cb5a450f12975760bb0ddb391a057449feff3c1d1830d25953",
+          "sha256": "63d592f6658263e58ba3d2fc1f16ba915db5fdfac45588b45b0f64e9e1559885",
+          "sha1": "590f1b5ea8bab81940c322cc717a661c331e17a8",
+          "md5": "e5b80bc0fe44ad7f6eac429723cb08bf"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jspecify",
+          "module": "jspecify",
+          "version": {
+            "requires": "1.0.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ng-api-9.6.6.jar",
+          "url": "core-ng-api-9.6.6.jar",
+          "size": 11023,
+          "sha512": "914effaa0d4b309ced5e9d859cd91188598f2628bcafc322d221c21342036c7a1a110c7d9098f7cb5a450f12975760bb0ddb391a057449feff3c1d1830d25953",
+          "sha256": "63d592f6658263e58ba3d2fc1f16ba915db5fdfac45588b45b0f64e9e1559885",
+          "sha1": "590f1b5ea8bab81940c322cc717a661c331e17a8",
+          "md5": "e5b80bc0fe44ad7f6eac429723cb08bf"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "core-ng-api-9.6.6-sources.jar",
+          "url": "core-ng-api-9.6.6-sources.jar",
+          "size": 8666,
+          "sha512": "7b95ee76b19b9223d4767b95af304a49180aedb4482454184d2be41dacad66a87d3d93ac97141fd48807f64696f8b46635acf1b8ef036fbc3c390bd55ee5c6c2",
+          "sha256": "8d2771abb14519d19f04b5d2ce48d120f20429e9693cd8167d5e89d55e068a2e",
+          "sha1": "85baaf2da1f75e6d27c0d2a781bf7b679709f5a4",
+          "md5": "0371d94c4fcf66d0dbaafa53eee89457"
+        }
+      ]
+    }
+  ]
+}

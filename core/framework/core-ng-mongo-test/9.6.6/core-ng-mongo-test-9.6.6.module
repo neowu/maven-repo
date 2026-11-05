@@ -1,0 +1,103 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "core.framework",
+    "module": "core-ng-mongo-test",
+    "version": "9.6.6",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "core-ng-mongo-test-9.6.6.jar",
+          "url": "core-ng-mongo-test-9.6.6.jar",
+          "size": 2944,
+          "sha512": "0204317108edfb678fc03fa06568ed379a7142e5267691d6a6ce7eb6dba47b4b47eaca57d45701b29042322f39855daf40b58c2b6eda5c5c3f4db853f911f408",
+          "sha256": "596851678b4d85d601dcc847c99f2251c42eb72c745cb710b0c605ef7e674d33",
+          "sha1": "e967d042f8741e96c94b9a142f7165f4b47cb572",
+          "md5": "c69c273e898020f7579202a83befa9c8"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 25,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "core.framework",
+          "module": "core-ng-test",
+          "version": {
+            "requires": "9.6.6"
+          }
+        },
+        {
+          "group": "core.framework",
+          "module": "core-ng-mongo",
+          "version": {
+            "requires": "9.6.6"
+          }
+        },
+        {
+          "group": "de.bwaldvogel",
+          "module": "mongo-java-server",
+          "version": {
+            "requires": "1.47.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-ng-mongo-test-9.6.6.jar",
+          "url": "core-ng-mongo-test-9.6.6.jar",
+          "size": 2944,
+          "sha512": "0204317108edfb678fc03fa06568ed379a7142e5267691d6a6ce7eb6dba47b4b47eaca57d45701b29042322f39855daf40b58c2b6eda5c5c3f4db853f911f408",
+          "sha256": "596851678b4d85d601dcc847c99f2251c42eb72c745cb710b0c605ef7e674d33",
+          "sha1": "e967d042f8741e96c94b9a142f7165f4b47cb572",
+          "md5": "c69c273e898020f7579202a83befa9c8"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "core-ng-mongo-test-9.6.6-sources.jar",
+          "url": "core-ng-mongo-test-9.6.6-sources.jar",
+          "size": 2083,
+          "sha512": "8c12b8ad449364ac1d290e8cec863d92633bd1443e4408daa40f814384a64cdd3d683af5d33488f8a9eeaaf9832ee1d31f6d26d4b9d0982b02266d55a1b5df3e",
+          "sha256": "b2d8ac5333e2e7dd95a5f6e9c57a5608eba2c47d4891aaa0699cd96bacb2442e",
+          "sha1": "ad489901402164035764b5d2ac6b5dddc4bea009",
+          "md5": "29dccc03872e24b373f96ea1c1917d91"
+        }
+      ]
+    }
+  ]
+}
